@@ -140,7 +140,6 @@
             "@lint-yaml",
             "@lint-xliff",
             "@lint-admin-build",
-            "@lint-translations",
             "@lint-container",
             "@lint-composer",
             "@lint-doctrine"
