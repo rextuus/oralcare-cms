@@ -1,4 +1,4 @@
-FROM php:8.5.14-apache
+FROM php:8.6.0-apache
 
 # Apache DocumentRoot auf /public setzen
 ENV APACHE_DOCUMENT_ROOT /var/www/html/public
